@@ -1,0 +1,52 @@
+01_coin_drop_on_concrete.mp3	coin drop on concrete	PetervH	CC0	https://freesound.org/people/PetervH/sounds/324760
+02_Real_Coin_Drop.mp3	Real Coin Drop	Rocotilos	CC0	https://freesound.org/people/Rocotilos/sounds/343462
+03_Coin_Dropped.mp3	Coin Dropped	kermite607	CC0	https://freesound.org/people/kermite607/sounds/368203
+04_coins_dropping_on_ceramic_plate.mp3	coins dropping on ceramic plate.wav	tec_studio	CC0	https://freesound.org/people/tec_studio/sounds/362759
+05_Coin_dropped_on_table_3.mp3	Coin dropped on table 3	HoseNoseSounds	CC0	https://freesound.org/people/HoseNoseSounds/sounds/510732
+06_Coin_dropped_on_table_4.mp3	Coin dropped on table 4	HoseNoseSounds	CC0	https://freesound.org/people/HoseNoseSounds/sounds/510731
+07_Coin_dropped_on_table_1.mp3	Coin dropped on table 1	HoseNoseSounds	CC0	https://freesound.org/people/HoseNoseSounds/sounds/510734
+08_Coin_dropped_on_table_2.mp3	Coin dropped on table 2	HoseNoseSounds	CC0	https://freesound.org/people/HoseNoseSounds/sounds/510733
+09_Natural_Metal_Coin_Sound_3.mp3	Natural Metal Coin Sound 3.wav	The-Sacha-Rush	CC0	https://freesound.org/people/The-Sacha-Rush/sounds/400113
+10_Natural_Metal_Coin_Sound_5.mp3	Natural Metal Coin Sound 5.wav	The-Sacha-Rush	CC0	https://freesound.org/people/The-Sacha-Rush/sounds/400116
+11_Natural_Metal_Coin_Sound_2.mp3	Natural Metal Coin Sound 2.wav	The-Sacha-Rush	CC0	https://freesound.org/people/The-Sacha-Rush/sounds/400114
+12_Cash_register.mp3	Cash register	MaoDin204	CC0	https://freesound.org/people/MaoDin204/sounds/721774
+13_cash_register_chching.mp3	cash register chching	disman	CC0	https://freesound.org/people/disman/sounds/728224
+14_Cash_Register_Print_n_Rip_A1.mp3	Cash Register Print'n'Rip A1	unfa	CC0	https://freesound.org/people/unfa/sounds/163592
+15_Cash_Register.mp3	Cash Register	Plonkapple	CC0	https://freesound.org/people/Plonkapple/sounds/550451
+16_Deep_Whoosh_1.mp3	Deep Whoosh #1	Kinoton	CC0	https://freesound.org/people/Kinoton/sounds/351256
+17_Swosh_swoosh_whoosh_air_sound_free_high_.mp3	Swosh swoosh whoosh air sound, free, high quality	qubodup	CC0	https://freesound.org/people/qubodup/sounds/60026
+18_Swipe_Whoosh.mp3	Swipe Whoosh	qubodup	CC0	https://freesound.org/people/qubodup/sounds/60007
+19_13th_Whoosh_Swing_Sound.mp3	13th Whoosh Swing Sound	qubodup	CC0	https://freesound.org/people/qubodup/sounds/60000
+20_Space_Swoosh_brighter.mp3	Space Swoosh - brighter	GameAudio	CC0	https://freesound.org/people/GameAudio/sounds/220191
+21_Swoosh_15_Windy.mp3	Swoosh 15 Windy	qubodup	CC0	https://freesound.org/people/qubodup/sounds/60002
+22_Swoosh_3.mp3	Swoosh 3	D4XX	CC0	https://freesound.org/people/D4XX/sounds/607250
+23_Swish_5.mp3	Swish 5	ihitokage	CC0	https://freesound.org/people/ihitokage/sounds/395368
+24_Cinematic_Impact.mp3	Cinematic Impact	Rizzard	CC0	https://freesound.org/people/Rizzard/sounds/559387
+25_Deep_Boom.mp3	Deep Boom	Za-Games	CC0	https://freesound.org/people/Za-Games/sounds/539968
+26_Bass_Impact_Ki_01.mp3	Bass Impact - Ki_01.mp3	Kievinay	CC0	https://freesound.org/people/Kievinay/sounds/512389
+27_super_low_bass_hit_kick_drum_wAv.mp3	super low bass hit kick drum wAv	phluidbox	CC0	https://freesound.org/people/phluidbox/sounds/339437
+28_tiles_smashing.mp3	tiles smashing.mp3	ToaTom	CC0	https://freesound.org/people/ToaTom/sounds/148036
+29_Breaking_Big_Dish.mp3	Breaking Big Dish.aif	rebeat	CC0	https://freesound.org/people/rebeat/sounds/128259
+30_Breaking_Dish_1.mp3	Breaking Dish_1.aif	rebeat	CC0	https://freesound.org/people/rebeat/sounds/128258
+31_Glass_Break_1.mp3	Glass Break 1.wav	mccormick_iain	CC0	https://freesound.org/people/mccormick_iain/sounds/371094
+32_Pop_2.mp3	Pop 2	greenvwbeetle	CC0	https://freesound.org/people/greenvwbeetle/sounds/244654
+33_Pop_5.mp3	Pop 5	greenvwbeetle	CC0	https://freesound.org/people/greenvwbeetle/sounds/244657
+34_UI_click.mp3	UI click	Ranner	CC0	https://freesound.org/people/Ranner/sounds/488534
+35_SFX_UI_Button_Click.mp3	SFX UI Button Click	suntemple	CC0	https://freesound.org/people/suntemple/sounds/253168
+36_Menu_Scroll_Selection_Sound.mp3	Menu Scroll/ Selection Sound	CS279	CC0	https://freesound.org/people/CS279/sounds/200469
+37_Menu_Scroll_Selection_Sound.mp3	Menu Scroll/ Selection Sound	CS279	CC0	https://freesound.org/people/CS279/sounds/198448
+38_Screen_tap.mp3	Screen tap	EilasSFX	CC0	https://freesound.org/people/EilasSFX/sounds/536315
+39_Switch_click_4.mp3	Switch click 4.wav	deleted_user_2104797	CC0	https://freesound.org/people/deleted_user_2104797/sounds/164549
+40_Switch_click_5.mp3	Switch click 5.wav	deleted_user_2104797	CC0	https://freesound.org/people/deleted_user_2104797/sounds/164553
+41_Notification_Sound.mp3	Notification Sound	yfjesse	CC0	https://freesound.org/people/yfjesse/sounds/235911
+42_Chime_Notification.mp3	Chime Notification	Jofae	CC0	https://freesound.org/people/Jofae/sounds/380482
+43_Notification_Sound.mp3	Notification Sound	thehorriblejoke	CC0	https://freesound.org/people/thehorriblejoke/sounds/583554
+44_Notification_Sound.mp3	Notification Sound	Rickplayer	CC0	https://freesound.org/people/Rickplayer/sounds/530480
+45_reverse_cymbal.mp3	reverse cymbal.wav	John Rayson	CC0	https://freesound.org/people/John%20Rayson/sounds/23127
+46_Reversed_Crash_Cymbal.mp3	Reversed Crash Cymbal	TheEndOfACycle	CC0	https://freesound.org/people/TheEndOfACycle/sounds/674291
+47_Riser.mp3	Riser	Rizzard	CC0	https://freesound.org/people/Rizzard/sounds/561207
+48_Energy_Riser.mp3	Energy Riser	magnuswaker	CC0	https://freesound.org/people/magnuswaker/sounds/522095
+49_Backwards_Whoosh.mp3	Backwards Whoosh	SlavicMagic	CC0	https://freesound.org/people/SlavicMagic/sounds/446010
+50_Ding_1.mp3	Ding 1	greenvwbeetle	CC0	https://freesound.org/people/greenvwbeetle/sounds/241288
+51_Elevator_Ding.mp3	Elevator Ding	collierhs_colinlib	CC0	https://freesound.org/people/collierhs_colinlib/sounds/588718
+52_bell_ding_1.mp3	bell ding 1.wav	5ro4	CC0	https://freesound.org/people/5ro4/sounds/611113

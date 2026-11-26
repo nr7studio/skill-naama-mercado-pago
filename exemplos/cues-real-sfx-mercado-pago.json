@@ -1,0 +1,741 @@
+{
+ "duration": 32.68,
+ "keep_audio": "no",
+ "base_audio": [
+  {
+   "file": "LOCUCAO.mp3",
+   "keep_level": true
+  }
+ ],
+ "cues": [
+  {
+   "t": 0.17,
+   "label": "thump_appear_1.wav",
+   "file": "SFXLIB_EARSHOT/thump_appear_1.wav",
+   "role": "foley",
+   "gain_db": -7
+  },
+  {
+   "t": 0.62,
+   "label": "thump_appear_2.wav",
+   "file": "SFXLIB_EARSHOT/thump_appear_2.wav",
+   "role": "foley",
+   "gain_db": -7
+  },
+  {
+   "t": 1.06,
+   "label": "thump_appear_3.wav",
+   "file": "SFXLIB_EARSHOT/thump_appear_3.wav",
+   "role": "foley",
+   "gain_db": -6
+  },
+  {
+   "t": 0.84,
+   "label": "46_Reversed_Crash_Cymbal.wav",
+   "file": "SFXLIB_OPENVERSE/46_Reversed_Crash_Cymbal.wav",
+   "role": "riser",
+   "gain_db": -8,
+   "anchor": "peak"
+  },
+  {
+   "t": 0.84,
+   "label": "26_Bass_Impact_Ki_01.wav",
+   "file": "SFXLIB_OPENVERSE/26_Bass_Impact_Ki_01.wav",
+   "role": "hit",
+   "gain_db": -10
+  },
+  {
+   "t": 1.08,
+   "label": "17_Swosh_swoosh_whoosh_air_sou",
+   "file": "SFXLIB_OPENVERSE/17_Swosh_swoosh_whoosh_air_sound_free_high_.wav",
+   "role": "whoosh",
+   "gain_db": -4
+  },
+  {
+   "t": 1.36,
+   "label": "23_Swish_5.wav",
+   "file": "SFXLIB_OPENVERSE/23_Swish_5.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t": 2.12,
+   "label": "49_Backwards_Whoosh.wav",
+   "file": "SFXLIB_OPENVERSE/49_Backwards_Whoosh.wav",
+   "role": "whoosh",
+   "gain_db": -4,
+   "anchor": "peak"
+  },
+  {
+   "t": 2.26,
+   "label": "pop_bubble_1.wav",
+   "file": "SFXLIB_EARSHOT/pop_bubble_1.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 2.72,
+   "label": "18_Swipe_Whoosh.wav",
+   "file": "SFXLIB_OPENVERSE/18_Swipe_Whoosh.wav",
+   "role": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t": 3.3,
+   "label": "47_Riser.wav",
+   "file": "SFXLIB_OPENVERSE/47_Riser.wav",
+   "role": "riser",
+   "gain_db": -6,
+   "anchor": "peak"
+  },
+  {
+   "t": 3.3,
+   "label": "24_Cinematic_Impact.wav",
+   "file": "SFXLIB_OPENVERSE/24_Cinematic_Impact.wav",
+   "role": "hit",
+   "gain_db": -9
+  },
+  {
+   "t": 3.66,
+   "label": "52_bell_ding_1.wav",
+   "file": "SFXLIB_OPENVERSE/52_bell_ding_1.wav",
+   "role": "chime",
+   "gain_db": -17
+  },
+  {
+   "t": 5.2,
+   "label": "pop_soft_1.wav",
+   "file": "SFXLIB_EARSHOT/pop_soft_1.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 5.75,
+   "label": "20_Space_Swoosh_brighter.wav",
+   "file": "SFXLIB_OPENVERSE/20_Space_Swoosh_brighter.wav",
+   "role": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t": 6.36,
+   "label": "33_Pop_5.wav",
+   "file": "SFXLIB_OPENVERSE/33_Pop_5.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 7.05,
+   "label": "suck_in_1.wav",
+   "file": "SFXLIB_EARSHOT/suck_in_1.wav",
+   "role": "whoosh",
+   "gain_db": -4,
+   "anchor": "end"
+  },
+  {
+   "t": 7.3,
+   "label": "swish_fast_2.wav",
+   "file": "SFXLIB_EARSHOT/swish_fast_2.wav",
+   "role": "whoosh",
+   "gain_db": -10,
+   "highpass": 1500
+  },
+  {
+   "t": 7.6,
+   "label": "09_Natural_Metal_Coin_Sound_3.",
+   "file": "SFXLIB_OPENVERSE/09_Natural_Metal_Coin_Sound_3.wav",
+   "role": "coin",
+   "gain_db": -5
+  },
+  {
+   "t": 7.86,
+   "label": "41_Notification_Sound.wav",
+   "file": "SFXLIB_OPENVERSE/41_Notification_Sound.wav",
+   "role": "chime",
+   "gain_db": -10
+  },
+  {
+   "t": 8.05,
+   "label": "whoosh_soft_2.wav",
+   "file": "SFXLIB_EARSHOT/whoosh_soft_2.wav",
+   "role": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t": 8.45,
+   "label": "21_Swoosh_15_Windy.wav",
+   "file": "SFXLIB_OPENVERSE/21_Swoosh_15_Windy.wav",
+   "role": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 9.48,
+   "label": "35_SFX_UI_Button_Click.wav",
+   "file": "SFXLIB_OPENVERSE/35_SFX_UI_Button_Click.wav",
+   "role": "click",
+   "gain_db": -2
+  },
+  {
+   "t": 10.0,
+   "label": "44_Notification_Sound.wav",
+   "file": "SFXLIB_OPENVERSE/44_Notification_Sound.wav",
+   "role": "chime",
+   "gain_db": -10
+  },
+  {
+   "t": 10.72,
+   "label": "16_Deep_Whoosh_1.wav",
+   "file": "SFXLIB_OPENVERSE/16_Deep_Whoosh_1.wav",
+   "role": "whoosh",
+   "gain_db": -3,
+   "anchor": "peak",
+   "max_dur": 1.4
+  },
+  {
+   "t": 10.98,
+   "label": "thump_appear_4.wav",
+   "file": "SFXLIB_EARSHOT/thump_appear_4.wav",
+   "role": "foley",
+   "gain_db": -6
+  },
+  {
+   "t": 11.889,
+   "label": "09_Natural_Metal_Coin_Sound_3.",
+   "file": "SFXLIB_OPENVERSE/09_Natural_Metal_Coin_Sound_3.wav",
+   "role": "coin",
+   "gain_db": -4,
+   "pitch": 0.0,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 12.223,
+   "label": "11_Natural_Metal_Coin_Sound_2.",
+   "file": "SFXLIB_OPENVERSE/11_Natural_Metal_Coin_Sound_2.wav",
+   "role": "coin",
+   "gain_db": -4,
+   "pitch": 0.3,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 14.848,
+   "label": "03_Coin_Dropped.wav",
+   "file": "SFXLIB_OPENVERSE/03_Coin_Dropped.wav",
+   "role": "coin",
+   "gain_db": -7.5,
+   "pitch": 0.6,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.043,
+   "label": "02_Real_Coin_Drop.wav",
+   "file": "SFXLIB_OPENVERSE/02_Real_Coin_Drop.wav",
+   "role": "coin",
+   "gain_db": -7.75,
+   "pitch": 0.9,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.198,
+   "label": "coin_cup_1.wav",
+   "file": "SFXLIB_EARSHOT/coin_cup_1.wav",
+   "role": "coin",
+   "gain_db": -8.0,
+   "pitch": 1.2,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.312,
+   "label": "coin_cup_2.wav",
+   "file": "SFXLIB_EARSHOT/coin_cup_2.wav",
+   "role": "coin",
+   "gain_db": -8.25,
+   "pitch": 1.5,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.396,
+   "label": "coin_cup_3.wav",
+   "file": "SFXLIB_EARSHOT/coin_cup_3.wav",
+   "role": "coin",
+   "gain_db": -8.5,
+   "pitch": 1.8,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.478,
+   "label": "09_Natural_Metal_Coin_Sound_3.",
+   "file": "SFXLIB_OPENVERSE/09_Natural_Metal_Coin_Sound_3.wav",
+   "role": "coin",
+   "gain_db": -8.75,
+   "pitch": 2.1,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.541,
+   "label": "11_Natural_Metal_Coin_Sound_2.",
+   "file": "SFXLIB_OPENVERSE/11_Natural_Metal_Coin_Sound_2.wav",
+   "role": "coin",
+   "gain_db": -9.0,
+   "pitch": 2.4,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.602,
+   "label": "03_Coin_Dropped.wav",
+   "file": "SFXLIB_OPENVERSE/03_Coin_Dropped.wav",
+   "role": "coin",
+   "gain_db": -9.25,
+   "pitch": 2.7,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.653,
+   "label": "02_Real_Coin_Drop.wav",
+   "file": "SFXLIB_OPENVERSE/02_Real_Coin_Drop.wav",
+   "role": "coin",
+   "gain_db": -9.5,
+   "pitch": 3,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.694,
+   "label": "coin_cup_1.wav",
+   "file": "SFXLIB_EARSHOT/coin_cup_1.wav",
+   "role": "coin",
+   "gain_db": -9.75,
+   "pitch": 3,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 15.734,
+   "label": "coin_cup_2.wav",
+   "file": "SFXLIB_EARSHOT/coin_cup_2.wav",
+   "role": "coin",
+   "gain_db": -10.0,
+   "pitch": 3,
+   "pan": -0.3,
+   "lowpass": 7000,
+   "anchor": "arrive"
+  },
+  {
+   "t": 12.08,
+   "label": "rise_reverse_1.wav",
+   "file": "SFXLIB_EARSHOT/rise_reverse_1.wav",
+   "role": "riser",
+   "gain_db": -6,
+   "anchor": "end"
+  },
+  {
+   "t": 12.1,
+   "label": "pop_soft_2.wav",
+   "file": "SFXLIB_EARSHOT/pop_soft_2.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 12.64,
+   "label": "02_Real_Coin_Drop.wav",
+   "file": "SFXLIB_EARSHOT/tick_metal_1.wav",
+   "role": "coin",
+   "gain_db": -11,
+   "pitch": 0,
+   "pan": -0.6
+  },
+  {
+   "t": 12.71,
+   "label": "03_Coin_Dropped.wav",
+   "file": "SFXLIB_EARSHOT/note_coin_1.wav",
+   "role": "coin",
+   "gain_db": -11,
+   "pitch": 2,
+   "pan": -0.3
+  },
+  {
+   "t": 12.78,
+   "label": "02_Real_Coin_Drop.wav",
+   "file": "SFXLIB_EARSHOT/tick_metal_2.wav",
+   "role": "coin",
+   "gain_db": -11,
+   "pitch": 4,
+   "pan": 0.0
+  },
+  {
+   "t": 12.85,
+   "label": "03_Coin_Dropped.wav",
+   "file": "SFXLIB_EARSHOT/note_coin_2.wav",
+   "role": "coin",
+   "gain_db": -11,
+   "pitch": 5,
+   "pan": 0.29999999999999993
+  },
+  {
+   "t": 12.78,
+   "label": "whoosh_soft_3.wav",
+   "file": "SFXLIB_EARSHOT/whoosh_soft_3.wav",
+   "role": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 12.9,
+   "label": "thump_appear_1.wav",
+   "file": "SFXLIB_EARSHOT/drip_bloop_2.wav",
+   "role": "pop",
+   "gain_db": -2
+  },
+  {
+   "t": 13.14,
+   "label": "39_Switch_click_4.wav",
+   "file": "SFXLIB_OPENVERSE/39_Switch_click_4.wav",
+   "role": "click",
+   "gain_db": 0,
+   "anchor": "peak"
+  },
+  {
+   "t": 13.95,
+   "label": "19_13th_Whoosh_Swing_Sound.wav",
+   "file": "SFXLIB_OPENVERSE/19_13th_Whoosh_Swing_Sound.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t": 14.05,
+   "label": "22_Swoosh_3.wav",
+   "file": "SFXLIB_OPENVERSE/22_Swoosh_3.wav",
+   "role": "whoosh",
+   "gain_db": -7,
+   "pan": -0.6
+  },
+  {
+   "t": 14.75,
+   "label": "04_coins_dropping_on_ceramic_p",
+   "file": "SFXLIB_OPENVERSE/04_coins_dropping_on_ceramic_plate.wav",
+   "role": "coin",
+   "gain_db": -14,
+   "pan": -0.3,
+   "lowpass": 6000,
+   "anchor": "start"
+  },
+  {
+   "t": 15.45,
+   "label": "29_Breaking_Big_Dish.wav",
+   "file": "SFXLIB_OPENVERSE/29_Breaking_Big_Dish.wav",
+   "role": "hit",
+   "gain_db": -2,
+   "anchor": "start"
+  },
+  {
+   "t": 15.5,
+   "label": "30_Breaking_Dish_1.wav",
+   "file": "SFXLIB_OPENVERSE/30_Breaking_Dish_1.wav",
+   "role": "foley",
+   "gain_db": -8,
+   "anchor": "start",
+   "pan": 0.4
+  },
+  {
+   "t": 15.55,
+   "label": "01_coin_drop_on_concrete.wav",
+   "file": "SFXLIB_OPENVERSE/01_coin_drop_on_concrete.wav",
+   "role": "coin",
+   "gain_db": -6,
+   "pan": -0.5
+  },
+  {
+   "t": 15.6,
+   "label": "coins_floor_1.wav",
+   "file": "SFXLIB_EARSHOT/coins_floor_1.wav",
+   "role": "coin",
+   "gain_db": -8,
+   "pan": 0.5
+  },
+  {
+   "t": 15.45,
+   "label": "25_Deep_Boom.wav",
+   "file": "SFXLIB_OPENVERSE/25_Deep_Boom.wav",
+   "role": "hit",
+   "gain_db": -8
+  },
+  {
+   "t": 16.0,
+   "label": "20_Space_Swoosh_brighter.wav",
+   "file": "SFXLIB_OPENVERSE/20_Space_Swoosh_brighter.wav",
+   "role": "whoosh",
+   "gain_db": -5,
+   "anchor": "peak"
+  },
+  {
+   "t": 16.08,
+   "label": "27_super_low_bass_hit_kick_dru",
+   "file": "SFXLIB_OPENVERSE/27_super_low_bass_hit_kick_drum_wAv.wav",
+   "role": "hit",
+   "gain_db": -10
+  },
+  {
+   "t": 16.94,
+   "label": "pop_soft_3.wav",
+   "file": "SFXLIB_EARSHOT/type_soft_1.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 17.05,
+   "label": "17_Swosh_swoosh_whoosh_air_sou",
+   "file": "SFXLIB_OPENVERSE/17_Swosh_swoosh_whoosh_air_sound_free_high_.wav",
+   "role": "whoosh",
+   "gain_db": -7,
+   "pan": 0.6
+  },
+  {
+   "t": 17.45,
+   "label": "13_cash_register_chching.wav",
+   "file": "SFXLIB_OPENVERSE/13_cash_register_chching.wav",
+   "role": "coin",
+   "gain_db": -7
+  },
+  {
+   "t": 18.08,
+   "label": "49_Backwards_Whoosh.wav",
+   "file": "SFXLIB_OPENVERSE/49_Backwards_Whoosh.wav",
+   "role": "whoosh",
+   "gain_db": -5,
+   "anchor": "peak"
+  },
+  {
+   "t": 18.32,
+   "label": "27_super_low_bass_hit_kick_dru",
+   "file": "SFXLIB_OPENVERSE/27_super_low_bass_hit_kick_drum_wAv.wav",
+   "role": "hit",
+   "gain_db": -11
+  },
+  {
+   "t": 19.44,
+   "label": "ui_pop_blip_1.wav",
+   "file": "SFXLIB_EARSHOT/ui_pop_blip_1.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 19.97,
+   "label": "38_Screen_tap.wav",
+   "file": "SFXLIB_OPENVERSE/38_Screen_tap.wav",
+   "role": "click",
+   "gain_db": -1,
+   "anchor": "peak"
+  },
+  {
+   "t": 20.12,
+   "label": "42_Chime_Notification.wav",
+   "file": "SFXLIB_OPENVERSE/42_Chime_Notification.wav",
+   "role": "chime",
+   "gain_db": -9
+  },
+  {
+   "t": 20.6,
+   "label": "swish_fast_3.wav",
+   "file": "SFXLIB_EARSHOT/swish_fast_3.wav",
+   "role": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t": 20.85,
+   "label": "36_Menu_Scroll_Selection_Sound",
+   "file": "SFXLIB_OPENVERSE/36_Menu_Scroll_Selection_Sound.wav",
+   "role": "ui",
+   "gain_db": -10
+  },
+  {
+   "t": 21.22,
+   "label": "50_Ding_1.wav",
+   "file": "SFXLIB_OPENVERSE/50_Ding_1.wav",
+   "role": "chime",
+   "gain_db": -10
+  },
+  {
+   "t": 21.86,
+   "label": "rise_air.wav",
+   "file": "SFXLIB_EARSHOT/rise_air.wav",
+   "role": "riser",
+   "gain_db": -7,
+   "anchor": "end"
+  },
+  {
+   "t": 21.86,
+   "label": "25_Deep_Boom.wav",
+   "file": "SFXLIB_OPENVERSE/25_Deep_Boom.wav",
+   "role": "hit",
+   "gain_db": -12
+  },
+  {
+   "t": 22.53,
+   "label": "35_SFX_UI_Button_Click.wav",
+   "file": "SFXLIB_OPENVERSE/35_SFX_UI_Button_Click.wav",
+   "role": "click",
+   "gain_db": -6
+  },
+  {
+   "t": 22.83,
+   "label": "37_Menu_Scroll_Selection_Sound",
+   "file": "SFXLIB_OPENVERSE/37_Menu_Scroll_Selection_Sound.wav",
+   "role": "click",
+   "gain_db": -6
+  },
+  {
+   "t": 23.13,
+   "label": "34_UI_click.wav",
+   "file": "SFXLIB_OPENVERSE/34_UI_click.wav",
+   "role": "click",
+   "gain_db": -6
+  },
+  {
+   "t": 22.98,
+   "label": "pop_bubble_2.wav",
+   "file": "SFXLIB_EARSHOT/pop_bubble_2.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 23.42,
+   "label": "43_Notification_Sound.wav",
+   "file": "SFXLIB_OPENVERSE/43_Notification_Sound.wav",
+   "role": "chime",
+   "gain_db": -10
+  },
+  {
+   "t": 23.98,
+   "label": "pop_soft_4.wav",
+   "file": "SFXLIB_EARSHOT/flick_thin_1.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 24.94,
+   "label": "tap_tone_2.wav",
+   "file": "SFXLIB_EARSHOT/tap_tone_2.wav",
+   "role": "click",
+   "gain_db": -3
+  },
+  {
+   "t": 25.85,
+   "label": "whoosh_deep_2.wav",
+   "file": "SFXLIB_EARSHOT/whoosh_deep_2.wav",
+   "role": "whoosh",
+   "gain_db": -5
+  },
+  {
+   "t": 26.7,
+   "label": "21_Swoosh_15_Windy.wav",
+   "file": "SFXLIB_OPENVERSE/21_Swoosh_15_Windy.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t": 27.45,
+   "label": "19_13th_Whoosh_Swing_Sound.wav",
+   "file": "SFXLIB_OPENVERSE/19_13th_Whoosh_Swing_Sound.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t": 27.3,
+   "label": "drip_bloop_1.wav",
+   "file": "SFXLIB_EARSHOT/drip_bloop_1.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 27.98,
+   "label": "suck_in_2.wav",
+   "file": "SFXLIB_EARSHOT/suck_in_2.wav",
+   "role": "whoosh",
+   "gain_db": -5,
+   "anchor": "end"
+  },
+  {
+   "t": 29.44,
+   "label": "24_Cinematic_Impact.wav",
+   "file": "SFXLIB_OPENVERSE/24_Cinematic_Impact.wav",
+   "role": "hit",
+   "gain_db": -14
+  },
+  {
+   "t": 29.44,
+   "label": "ui_pop_blip_2",
+   "file": "SFXLIB_EARSHOT/ui_pop_blip_2.wav",
+   "role": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 30.05,
+   "label": "whoosh_sweep_1.wav",
+   "file": "SFXLIB_EARSHOT/whoosh_sweep_1.wav",
+   "role": "whoosh",
+   "gain_db": -7
+  },
+  {
+   "t": 30.56,
+   "label": "pop_soft_1.wav",
+   "file": "SFXLIB_EARSHOT/pop_soft_1.wav",
+   "role": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 30.63,
+   "label": "38_Screen_tap.wav",
+   "file": "SFXLIB_OPENVERSE/38_Screen_tap.wav",
+   "role": "click",
+   "gain_db": -1,
+   "anchor": "peak"
+  },
+  {
+   "t": 30.7,
+   "label": "34_UI_click.wav",
+   "file": "SFXLIB_OPENVERSE/34_UI_click.wav",
+   "role": "click",
+   "gain_db": -6
+  },
+  {
+   "t": 31.84,
+   "label": "thump_appear_2.wav",
+   "file": "SFXLIB_EARSHOT/thump_appear_2.wav",
+   "role": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 31.9,
+   "label": "tap_finger_3.wav",
+   "file": "SFXLIB_EARSHOT/tap_finger_3.wav",
+   "role": "click",
+   "gain_db": -1
+  },
+  {
+   "t": 31.98,
+   "label": "51_Elevator_Ding.wav",
+   "file": "SFXLIB_OPENVERSE/51_Elevator_Ding.wav",
+   "role": "chime",
+   "gain_db": -10
+  }
+ ]
+}

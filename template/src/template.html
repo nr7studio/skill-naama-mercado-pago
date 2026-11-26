@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercado Pago · Motion</title>
+<style>
+/* VOICE: comercial de banco, energia de agência
+   IDEA: coreografia contínua, câmera atravessa os cortes
+   PICTURE: o próprio vídeo 16:9 ocupa a tela
+   COLOUR and TYPE: amarelo #FFE600, ciano #00BCFF, azul #0A0080, branco · Harabara
+   LAYOUT: palco 1920x1080 escalado + barra de controle */
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#0d0d14;color:#fff;font:15px/1.4 system-ui,sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100%}
+#stageWrap{position:relative;flex:1;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;background:#00BCFF;--bl:.8em}
+#bg,.panel{position:absolute;inset:0;overflow:hidden}
+.bgc{position:absolute;left:0;top:0;border-radius:50%}
+#world{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.scene{position:absolute;inset:0}
+#pig,#gl{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+#fx{position:absolute;inset:0;pointer-events:none}
+.abs{position:absolute;left:0;top:0}
+.txt{font-family:H,sans-serif;line-height:1;white-space:nowrap;color:#0A0080;font-kerning:normal}
+.w{display:inline-block;transform-origin:50% 75%;opacity:0}
+.ch{position:relative;display:inline-block}
+.dl{display:inline-block;clip-path:inset(calc(var(--bl) - .54em) 0 -.3em 0)}
+.acc{position:absolute;left:50%;width:1em;margin-left:-.5em;top:calc(var(--bl) - 1em);height:1.4em;overflow:visible;pointer-events:none}
+.minus{display:inline-block;width:.32em;height:.105em;background:currentColor;border-radius:.05em;vertical-align:.21em;margin:0 .04em 0 0}
+.pill{width:0;opacity:0;z-index:-1}
+.txt{isolation:isolate}
+.extrato{background:#fff;overflow:hidden;box-shadow:0 30px 60px rgba(0,60,140,.18);transform-origin:50% 50%}
+.exIn{width:760px;height:520px;transform-origin:0 0}
+.row{position:absolute;left:40px;right:40px;height:104px;display:flex;align-items:center;justify-content:space-between;border-top:3px solid rgba(10,0,128,.08)}
+.row .txt{font-size:34px}
+.phone1{background:#0b0b10;transform-origin:50% 50%}
+.scr1{background:#fff;overflow:hidden}
+.isl{left:174px;top:24px;width:160px;height:46px;border-radius:23px;background:#0b0b10}
+.ball{left:0;top:0;border-radius:50%;background-image:radial-gradient(circle at 34% 30%,rgba(255,255,255,1) 0,rgba(255,255,255,0) 40%),linear-gradient(150deg,rgba(255,255,255,0) 40%,rgba(10,0,128,.14) 100%);box-shadow:0 12px 26px rgba(0,40,120,.32);transform-origin:50% 100%}
+.echo{box-shadow:none;background-image:none}
+.zcard{width:760px;height:300px;background:#fff;border-radius:44px;box-shadow:0 30px 60px rgba(0,60,140,.2);transform-origin:50% 50%;opacity:0}
+.zline{position:absolute;right:30px;top:150px}
+.ndisk{background:#0A0080}
+.cdisk{background:#00BCFF;border-radius:50%}
+.ydisk{left:0;top:0;width:1920px;height:1080px;background:radial-gradient(circle at 50% 50%,#FFEA1F 0,#FFE600 55%,#FFDE00 100%)}
+
+.pause{border-radius:50%;background:#00BCFF;display:flex;align-items:center;justify-content:center;gap:16%}
+.pause i{display:block;width:15%;height:44%;background:#fff;border-radius:6px}
+.disk{border-radius:50%;background:#00BCFF}
+.phone2d{overflow:hidden}
+.bz{position:absolute}
+.scr{position:absolute;object-fit:cover;object-position:50% 0}
+.ck{display:inline-block;width:.9em;height:.9em;vertical-align:-.08em;margin-right:.25em}
+.ck svg{width:100%;height:100%;display:block}
+.ck path{stroke-dasharray:1;stroke-dashoffset:1}
+.mcard{background:#fff;box-shadow:0 30px 70px rgba(120,90,0,.22);transform-origin:50% 50%;overflow:hidden}
+.mstrike{left:-10px;top:104px;height:18px;width:0;background:#0A0080;border-radius:9px}
+.ck2{width:116px;height:116px}.ck2 svg,.ckw svg{width:100%;height:100%;display:block}.ck2 path,.ckw path{stroke-dasharray:1;stroke-dashoffset:1}
+.chip{display:flex;align-items:center;gap:22px;padding:22px 34px 22px 24px;background:#fff;border-radius:40px;box-shadow:0 20px 50px rgba(120,90,0,.2);transform-origin:0 50%;opacity:0}
+.chip .txt{font-size:66px}.ckw{width:76px;height:76px;display:block}
+.daychip{background:#fff;box-shadow:0 22px 50px rgba(0,60,140,.2);overflow:hidden;transform-origin:50% 100%;opacity:0}
+.dayin{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:26px 0 24px}
+.dlab{font-size:58px}.dval{font-size:34px;color:#00BCFF}
+.dcoin{width:78px;height:78px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF2A8 0,#F4BE3A 45%,#C98410 100%);box-shadow:inset 0 0 0 6px #E7A425;color:#B87414;font:bold 44px/78px Arial,sans-serif;text-align:center}
+.tgtrack{display:none}
+.notif{display:flex;align-items:center;gap:26px;padding:26px 44px 26px 28px;background:#fff;border-radius:44px;box-shadow:0 26px 60px rgba(0,50,120,.22);transform-origin:0 50%;opacity:0}
+.notif .n1{font-size:42px;color:rgba(10,0,128,.55)}.notif .n2{font-size:80px}.ckc{width:96px;height:96px;display:block}.ckc svg{width:100%;height:100%;display:block}.ckc path{stroke-dasharray:1;stroke-dashoffset:1}
+.chip.big .txt{font-size:110px}.chip.big .ckw{width:110px;height:110px}.chip.big{padding:26px 48px 26px 30px;border-radius:70px}
+.fc7{left:354px;top:104px;width:412px;height:872px;border-radius:60px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(120,90,0,.28)}
+.phone9{overflow:hidden}.scr9{overflow:hidden;background:#fff}
+.hand{left:0;top:0;transform-origin:30% 10%;filter:drop-shadow(0 12px 18px rgba(0,30,90,.35))}
+.bx{background:#00BCFF}
+.tgknob{border-radius:50%;background:#fff;box-shadow:0 10px 24px rgba(0,40,120,.3)}
+.card4{background:#fff;border-radius:44px;box-shadow:0 30px 60px rgba(0,60,140,.18);opacity:0;overflow:hidden}
+.c4row{left:0;width:740px;height:80px}
+.bar{left:360px;top:14px;height:52px;border-radius:26px;width:0}
+#ctrl{display:flex;gap:14px;align-items:center;padding:10px 16px;background:#15151f}
+#ctrl button{width:44px;height:44px;border-radius:22px;border:0;background:#FFE600;color:#0A0080;font-size:18px;cursor:pointer}
+#ctrl input[type=range]{flex:1;accent-color:#00BCFF;height:44px}
+#tl{min-width:70px;font-variant-numeric:tabular-nums}
+#ctrl label{display:flex;gap:6px;align-items:center;white-space:nowrap}
+</style></head><body>
+<div id="app">
+  <div id="stageWrap"><div id="stage">
+    <svg id="mbdefs" width="0" height="0" style="position:absolute"><defs><filter id="mb0" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb1" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb2" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb3" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb4" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb5" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb6" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb7" x="-40%" y="-10%" width="180%" height="120%"><feGaussianBlur stdDeviation="0 0"/></filter></defs></svg><div id="bg"></div><div id="world"></div><canvas id="pig"></canvas><canvas id="gl"></canvas><div id="fx"></div>
+  </div></div>
+  <div id="ctrl"><button id="play" aria-label="Play/Pause">▶</button><input id="bar" type="range" min="0" max="32.68" step="0.001" value="0"><span id="tl">0.00 s</span><label><input id="sfx" type="checkbox" checked> efeitos</label></div>
+</div>
+<script>/*BUNDLE*/</script>
+</body></html>
