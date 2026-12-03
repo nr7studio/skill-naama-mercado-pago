@@ -98,6 +98,17 @@ const betaEase = (a, b) => { const N = 2048, c = new Float64Array(N + 1);
 - O template é 60 fps, mas no motion Itaú ele pediu **30 fps**. Confirmar o fps antes de começar e escrever todo o
   timing em segundos (`t = frame / fps`), para trocar a taxa sem mexer nas curvas.
 
+### Duração mudou depois da curva pronta
+- Trocar o fps (via `t = frame / fps`) não resolve sozinho quando a *duração da cena* muda depois que a curva já
+  está calibrada: a velocidade precisa ser recalculada na mesma proporção (`nova_vel = vel_antiga / razão`, onde
+  `razão = nova_duração / duração_antiga`), senão a curva perde a forma original e o movimento acelera ou arrasta
+  diferente do que foi desenhado.
+
+### Espelho como atalho de entrada/saída
+- Para gerar a curva de saída a partir da de entrada (ou o contrário) sem redesenhar: inverter no tempo e trocar os
+  pontos de controle de entrada e saída (1-x, 1-y). Mantém a física coerente entre os dois lados do movimento com
+  metade do trabalho.
+
 ## Checklist de qualidade (pausar em qualquer ponto deve mostrar composição em transformação)
 - [ ] Nenhum elemento parado esperando a próxima cena; câmera e fundo sempre em movimento.
 - [ ] Antecipação antes de toda saída e de todo mergulho.
